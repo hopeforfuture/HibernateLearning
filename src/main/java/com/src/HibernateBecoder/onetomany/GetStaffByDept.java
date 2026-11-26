@@ -1,10 +1,10 @@
-package com.src.HibernateBecoder;
+package com.src.HibernateBecoder.onetomany;
 
 import java.util.List;
+import com.src.HibernateBecoder.HibernateUtil;
 
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
-import org.hibernate.Transaction;
 
 public class GetStaffByDept {
 

@@ -4,6 +4,10 @@ import java.util.Properties;
 
 import org.hibernate.SessionFactory;
 import org.hibernate.cfg.Configuration;
+import com.src.HibernateBecoder.onetomany.Department;
+import com.src.HibernateBecoder.onetomany.Staff;
+import com.src.HibernateBecoder.onetoone.User;
+import com.src.HibernateBecoder.onetoone.Profile;
 
 public class HibernateUtil {
 

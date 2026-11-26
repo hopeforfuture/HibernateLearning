@@ -1,4 +1,4 @@
-package com.src.HibernateBecoder;
+package com.src.HibernateBecoder.onetomany;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

@@ -1,6 +1,5 @@
-package com.src.HibernateBecoder;
-
-import java.util.Arrays;
+package com.src.HibernateBecoder.onetomany;
+import com.src.HibernateBecoder.HibernateUtil;
 import java.util.List;
 
 import org.hibernate.Session;

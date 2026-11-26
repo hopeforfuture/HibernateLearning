@@ -1,7 +1,5 @@
 package com.src.HibernateBecoder;
 
-import java.time.LocalDate;
-
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.hibernate.Transaction;

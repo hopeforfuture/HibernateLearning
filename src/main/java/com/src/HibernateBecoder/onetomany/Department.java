@@ -1,4 +1,4 @@
-package com.src.HibernateBecoder;
+package com.src.HibernateBecoder.onetomany;
 
 import java.util.ArrayList;
 import java.util.List;
