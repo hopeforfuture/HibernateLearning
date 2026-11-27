@@ -1,10 +1,7 @@
 package com.src.HibernateBecoder.manytomany;
 
-import java.util.List;
-
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
-import org.hibernate.Transaction;
 
 import com.src.HibernateBecoder.HibernateUtil;
 
