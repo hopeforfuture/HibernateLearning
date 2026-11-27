@@ -8,6 +8,8 @@ import com.src.HibernateBecoder.onetomany.Department;
 import com.src.HibernateBecoder.onetomany.Staff;
 import com.src.HibernateBecoder.onetoone.User;
 import com.src.HibernateBecoder.onetoone.Profile;
+import com.src.HibernateBecoder.manytomany.*;
+
 
 public class HibernateUtil {
 
@@ -59,12 +61,15 @@ public class HibernateUtil {
             properties.put("hibernate.hbm2ddl.auto", "update");
 
             configuration.setProperties(properties);
-            configuration.addAnnotatedClass(Student.class);
+            //configuration.addAnnotatedClass(Student.class);
             configuration.addAnnotatedClass(Employee.class);
             configuration.addAnnotatedClass(User.class);
             configuration.addAnnotatedClass(Profile.class);
             configuration.addAnnotatedClass(Department.class);
             configuration.addAnnotatedClass(Staff.class);
+            configuration.addAnnotatedClass(Course.class);
+            configuration.addAnnotatedClass(Student.class);
+            configuration.addAnnotatedClass(StudentCourse.class);
 
             sessionFactory = configuration.buildSessionFactory();
         }

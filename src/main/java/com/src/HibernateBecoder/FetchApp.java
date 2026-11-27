@@ -20,11 +20,11 @@ public class FetchApp {
 			System.out.println("Name: " + e1.getEmpName() + " Email: " + e1.getEmail() + " Salary: " + e1.getSalary() + " Joining Date: " + e1.getJoiningDate());
 		}
 		
-		System.out.println("List of students");
+		/*System.out.println("List of students");
 		List<Student> students = session.createQuery("FROM Student", Student.class).list();
 		for(var e2 : students) {
 			System.out.println("Name: " + e2.getName() + " Email: " + e2.getEmail() + " Address: " + e2.getAddress() + " College Name: " + e2.getAddress());
-		}
+		}*/
 	}
 
 }

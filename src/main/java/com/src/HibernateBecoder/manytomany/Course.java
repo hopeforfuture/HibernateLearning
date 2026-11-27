@@ -1,12 +1,15 @@
-package com.src.HibernateBecoder;
+package com.src.HibernateBecoder.manytomany;
+
+import java.util.HashSet;
+import java.util.Set;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
 import jakarta.persistence.Table;
-import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
@@ -14,24 +17,24 @@ import lombok.Setter;
 @Getter
 @Setter
 @NoArgsConstructor
-@AllArgsConstructor
 @Entity
-@Table(name = "students")
-public class Student {
-	
+@Table(name = "courses")
+public class Course {
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
-	private Integer id;
+	private int id;
 	
 	@Column(nullable = false)
-	private String name;
+	private String title;
 	
 	@Column(nullable = false)
-	private String email;
+	private String duration;
 	
-	@Column(nullable = false)
-	private String address;
+	@OneToMany(mappedBy = "course")
+	private Set<StudentCourse> enrollments = new HashSet<>();
 	
-	@Column(nullable = false)
-	private String collegeName;
+	public Course(String title, String duration) {
+		this.title = title;
+		this.duration = duration;
+	}
 }
