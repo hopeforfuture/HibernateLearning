@@ -4,7 +4,6 @@ import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 import org.hibernate.Transaction;
 import org.hibernate.query.MutationQuery;
-import org.hibernate.query.Query;
 
 import com.src.HibernateBecoder.HibernateUtil;
 
@@ -16,8 +15,7 @@ public class DeleteEnrollment {
 			Transaction tx = null;
 	        try (Session session = factory.openSession()) {
 	        	
-	        	tx = session.beginTransaction();
-	
+	        	tx = session.beginTransaction();	
 	            int studentId = 1;
 	            int courseId = 1;
 	            
